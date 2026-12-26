@@ -1,0 +1,35 @@
+name: Bug 反馈 / Bug Report
+description: 反馈在使用 Guidy 过程中遇到的异常、闪退或同步问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 使用平台 / Platform
+      options:
+        - Windows 桌面端 (Microsoft Store)
+        - Windows 桌面端 (安装包 Setup.exe)
+        - iOS 移动端
+        - 跨端同步 (Windows ↔ iOS)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 应用版本 / App Version
+      placeholder: 例如 0.7.1
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤 / What happened?
+      description: 请尽量写清你的操作步骤，以及预期与实际效果的差异。
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: 截图或录屏（可选，注意打码个人隐私）/ Screenshots
+      placeholder: 可直接把截图粘贴到这里

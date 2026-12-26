@@ -1,0 +1,33 @@
+name: 功能建议 / Feature Request
+description: 分享你希望 Guidy 新增的功能、交互优化或使用场景
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: 所属模块 / Area
+      options:
+        - 对话与 AI 规划
+        - 日程 / 日历视图
+        - 专注番茄钟
+        - 想法便利贴墙
+        - 跨端同步
+        - 视觉与动效
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 你的使用场景 / Use Case
+      description: 平时在什么情况下会遇到这个需求？
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 期望的体验 / Proposed Experience
+      description: 你希望 Guidy 怎么帮你解决？
+    validations:
+      required: false
